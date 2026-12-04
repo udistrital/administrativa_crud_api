@@ -1,9 +1,9 @@
 package controllers
 
 import (
-	"github.com/udistrital/administrativa_crud_api/models"
 	"encoding/json"
 	"fmt"
+	"github.com/udistrital/administrativa_crud_api/models"
 
 	"github.com/astaxie/beego"
 )
@@ -17,19 +17,16 @@ func (c *TrAprobacionMasivaDocumentosController) URLMapping() {
 	c.Mapping("AprobarDocumentos", c.AprobarDocumentos)
 }
 
-
-
 // AprobarDocumentos ...
 // @Title AprobarDocumentos
 // @Description create AprobarDocumentos
-// @Success 200 
+// @Success 200
 // @Failure 403 body is empty
 // @router / [post]
 func (c *TrAprobacionMasivaDocumentosController) AprobarDocumentos() {
 
 	var v []models.PagoMensual
 	if err := json.Unmarshal(c.Ctx.Input.RequestBody, &v); err == nil {
-
 
 		if err = models.AprobarDocumentos(&v); err == nil {
 			c.Ctx.Output.SetStatus(200)

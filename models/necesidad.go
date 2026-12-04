@@ -11,7 +11,7 @@ import (
 	"github.com/astaxie/beego/orm"
 )
 
-//Necesidad is the model for the necesidad data
+// Necesidad is the model for the necesidad data
 type Necesidad struct {
 	Id                        int                                 `orm:"column(id);pk;auto"`
 	Numero                    int                                 `orm:"column(numero);null"`
@@ -42,7 +42,7 @@ type Necesidad struct {
 	ProductoReversa           []*ProductoRubroNecesidad           `orm:"reverse(many)"`
 }
 
-//TableName show the Name of the table
+// TableName show the Name of the table
 func (t *Necesidad) TableName() string {
 	return "necesidad"
 }

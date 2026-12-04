@@ -6,7 +6,7 @@ import (
 	"github.com/astaxie/beego"
 )
 
-//  VigenciaContratoController operations for VigenciaContrato
+// VigenciaContratoController operations for VigenciaContrato
 type VigenciaContratoController struct {
 	beego.Controller
 }

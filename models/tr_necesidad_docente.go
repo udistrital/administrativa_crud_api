@@ -16,7 +16,7 @@ type TrNecesidadDocente struct {
 	DependenciaNecesidad *DependenciaNecesidad
 }
 
-//funcion para la transaccion de solicitudes
+// funcion para la transaccion de solicitudes
 func AddTrNecesidadDocente(m *TrNecesidadDocente) (alerta []string, err error) {
 	o := orm.NewOrm()
 	err = o.Begin()
@@ -90,5 +90,4 @@ func AddTrNecesidadDocente(m *TrNecesidadDocente) (alerta []string, err error) {
 		alerta = append(alerta, "Error: ¡Ocurrió un error al insertar la necesidad!")
 		return
 	}
-	return alerta, err
 }

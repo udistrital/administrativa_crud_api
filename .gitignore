@@ -1,5 +1,5 @@
 administrativa_crud_api
-administrativa_api
 lastupdate.tmp
-go.mod
-go.sum
+swagger/**
+!swagger/*.json
+!swagger/*.yml

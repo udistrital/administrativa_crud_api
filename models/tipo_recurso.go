@@ -10,12 +10,12 @@ import (
 )
 
 type TipoRecurso struct {
-	Id                int          `orm:"column(id);pk"`
-	Nombre            string       `orm:"column(nombre)"`
-	Descripcion       string       `orm:"column(descripcion);null"`
-	Activo            bool         `orm:"column(activo)"`
-	CodigoAbreviacion string       `orm:"column(codigo_abreviacion);null"`
-	NumerOrden        float64      `orm:"column(numer_orden);null"`
+	Id                int     `orm:"column(id);pk"`
+	Nombre            string  `orm:"column(nombre)"`
+	Descripcion       string  `orm:"column(descripcion);null"`
+	Activo            bool    `orm:"column(activo)"`
+	CodigoAbreviacion string  `orm:"column(codigo_abreviacion);null"`
+	NumerOrden        float64 `orm:"column(numer_orden);null"`
 }
 
 func (t *TipoRecurso) TableName() string {

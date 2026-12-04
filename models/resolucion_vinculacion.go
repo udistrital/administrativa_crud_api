@@ -37,13 +37,9 @@ func init() {
 	t := reflect.TypeOf(ResolucionVinculacion{})
 	for i := 0; i < t.NumField(); i++ {
 		field := t.Field(i)
-		tag := field.Tag.Get("orm")
-		column := ""
-		_, err := fmt.Sscanf(strings.Split(tag, ";")[0], "column(%s)", &column)
-		if err != nil {
-			beego.Error(err)
-		}
-		columnNames[field.Name] = column[:len(column)-1]
+		first, _, _ := strings.Cut(field.Tag.Get("orm"), ";")
+		column := strings.TrimSuffix(strings.TrimPrefix(first, "column("), ")")
+		columnNames[field.Name] = column
 	}
 }
 

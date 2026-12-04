@@ -10,10 +10,10 @@ import (
 )
 
 type TipoContrato struct {
-	Id                  int                `orm:"column(id);pk;auto"`
-	TipoContrato        string             `orm:"column(tipo_contrato);null"`
-	IdGrupoTipoContrato int 			   `orm:"column(id_grupo_tipo_contrato)"`
-	Estado              bool               `orm:"column(estado);null"`
+	Id                  int    `orm:"column(id);pk;auto"`
+	TipoContrato        string `orm:"column(tipo_contrato);null"`
+	IdGrupoTipoContrato int    `orm:"column(id_grupo_tipo_contrato)"`
+	Estado              bool   `orm:"column(estado);null"`
 }
 
 func (t *TipoContrato) TableName() string {
