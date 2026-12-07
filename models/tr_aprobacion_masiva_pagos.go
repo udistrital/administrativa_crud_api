@@ -6,7 +6,7 @@ import (
 	"github.com/astaxie/beego/orm"
 )
 
-//funcion para la aprobación masiva de pagos
+// funcion para la aprobación masiva de pagos
 func AprobarPagos(m *[]PagoMensual) (err error) {
 	o := orm.NewOrm()
 

@@ -45,7 +45,7 @@ func GetOnePrecontratado(idResolucion string, idPersona string) (precontratado *
 		fmt.Println("Consulta exitosa")
 	}
 
-	if temp != nil && len(temp) > 0 {
+	if len(temp) > 0 {
 		return temp[0]
 	} else {
 		return nil

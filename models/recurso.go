@@ -15,7 +15,7 @@ type Recurso struct {
 	Descripcion string       `orm:"column(descripcion)"`
 	Activo      bool         `orm:"column(activo);null"`
 	TipoRecurso *TipoRecurso `orm:"column(tipo_recurso);rel(fk);null"`
-	Recurso *Recurso `orm:"column(recurso);rel(fk);null"`
+	Recurso     *Recurso     `orm:"column(recurso);rel(fk);null"`
 }
 
 func (t *Recurso) TableName() string {

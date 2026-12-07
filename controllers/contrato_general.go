@@ -1,14 +1,14 @@
 package controllers
 
 import (
-	"github.com/udistrital/administrativa_crud_api/models"
 	"encoding/json"
 	"errors"
-	"strings"
 	"github.com/astaxie/beego"
+	"github.com/udistrital/administrativa_crud_api/models"
+	"strings"
 )
 
-//  ContratoGeneralController operations for ContratoGeneral
+// ContratoGeneralController operations for ContratoGeneral
 type ContratoGeneralController struct {
 	beego.Controller
 }

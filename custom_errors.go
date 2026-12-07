@@ -44,9 +44,3 @@ func badRequestJSONPage(rw http.ResponseWriter, r *http.Request) {
 		panic(err) //Nunca debe pasar
 	}
 }
-
-func notValidJSONPage(rw http.ResponseWriter, r *http.Request) {
-	if err := genericError(rw, outJSON{Err: "This element is not validable", Status: 233}); err != nil {
-		panic(err) //Nunca debe pasar
-	}
-}

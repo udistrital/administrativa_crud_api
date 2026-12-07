@@ -4,8 +4,8 @@ type AlertType string
 
 const (
 	AlertError   AlertType = "error"
-	AlertSucess            = "success"
-	AlertWarning           = "warning"
+	AlertSucess  AlertType = "success"
+	AlertWarning AlertType = "warning"
 )
 
 type Alert struct {

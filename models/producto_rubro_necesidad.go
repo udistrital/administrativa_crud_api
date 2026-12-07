@@ -10,7 +10,7 @@ import (
 	"github.com/astaxie/beego/orm"
 )
 
-//ProductoRubroNecesidad relaciona los productos de cada rubro que se seleccionen al crear una necesidad
+// ProductoRubroNecesidad relaciona los productos de cada rubro que se seleccionen al crear una necesidad
 type ProductoRubroNecesidad struct {
 	Id            int        `orm:"column(id);pk;auto"`
 	ProductoRubro int        `orm:"column(producto_rubro)"`
@@ -19,7 +19,7 @@ type ProductoRubroNecesidad struct {
 	FechaRegistro time.Time  `orm:"column(fecha_registro);type(date)"`
 }
 
-//TableName Asigna el nombre de la tabla
+// TableName Asigna el nombre de la tabla
 func (t *ProductoRubroNecesidad) TableName() string {
 	return "producto_rubro_necesidad"
 }

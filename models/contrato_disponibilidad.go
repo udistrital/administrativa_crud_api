@@ -11,13 +11,13 @@ import (
 )
 
 type ContratoDisponibilidad struct {
-	Id             int64 `orm:"column(id);pk;auto"`
-	NumeroCdp      int	`orm:"column(numero_cdp)"`
-	NumeroContrato string `orm:"column(numero_contrato)"`
+	Id             int64     `orm:"column(id);pk;auto"`
+	NumeroCdp      int       `orm:"column(numero_cdp)"`
+	NumeroContrato string    `orm:"column(numero_contrato)"`
 	FechaRegistro  time.Time `orm:"column(fecha_registro)"`
-	Vigencia       int `orm:"column(vigencia)"`
-	Estado         bool `orm:"column(estado)"`
-	VigenciaCdp    int  `orm:"column(vigencia_cdp)"`
+	Vigencia       int       `orm:"column(vigencia)"`
+	Estado         bool      `orm:"column(estado)"`
+	VigenciaCdp    int       `orm:"column(vigencia_cdp)"`
 }
 
 func (t *ContratoDisponibilidad) TableName() string {

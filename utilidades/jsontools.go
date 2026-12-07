@@ -11,7 +11,7 @@ func FillStruct(m interface{}, s interface{}) (err error) {
 	return
 }
 
-//funcion para generar canales de interface{}
+// funcion para generar canales de interface{}
 func GenChanInterface(mp ...interface{}) <-chan interface{} {
 	out := make(chan interface{})
 	go func() {
@@ -34,7 +34,7 @@ func digester(done <-chan interface{}, f func(interface{}, ...interface{}) inter
 	}
 }
 
-//funcion para administrar las go rutines armadas para la consulta de solicitudes de rp.
+// funcion para administrar las go rutines armadas para la consulta de solicitudes de rp.
 func Digest(done <-chan interface{}, f func(interface{}, ...interface{}) interface{}, in <-chan interface{}, params []interface{}) (outchan <-chan interface{}) {
 	out := make(chan interface{})
 	var wg sync.WaitGroup

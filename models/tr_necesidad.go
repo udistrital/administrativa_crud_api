@@ -10,7 +10,7 @@ import (
 	"github.com/astaxie/beego/orm"
 )
 
-//TrNecesidad is the model for the tr-necesidad artificial model data
+// TrNecesidad is the model for the tr-necesidad artificial model data
 type TrNecesidad struct {
 	Necesidad                   *Necesidad
 	Ffapropiacion               []*FuenteFinanciacionRubroNecesidad
@@ -23,7 +23,7 @@ type TrNecesidad struct {
 	ProductosNecesidad          []*ProductoRubroNecesidad
 }
 
-//TrEspecificacion is the model for the tr-especificacion artificial model data
+// TrEspecificacion is the model for the tr-especificacion artificial model data
 type TrEspecificacion struct {
 	EspecificacionTecnica *EspecificacionTecnica
 	RequisitoMinimo       []*RequisitoMinimo

@@ -1,3 +1,5 @@
 administrativa_crud_api
-administrativa_api
 lastupdate.tmp
+swagger/**
+!swagger/*.json
+!swagger/*.yml
